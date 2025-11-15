@@ -1,6 +1,5 @@
 #  1. Database & Instance Information
-
-<pre><html>
+<html>
 <body>
 <!--StartFragment--><html><head></head><body>
 View | Purpose
@@ -13,4 +12,4 @@ V$VERSION | Shows Oracle component versions (DB, PL/SQL, etc.)
 
 </body></html><!--EndFragment-->
 </body>
-</html></pre>
+</html>
